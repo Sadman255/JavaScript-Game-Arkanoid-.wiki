@@ -1,4 +1,4 @@
-# Functionality and MVP 
+## Functionality and MVP 
 
 The JavaScript Arkanoid game supports the following features:-
 
